@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightblue;
+        }
+
+        .container {
+            width: 400px;
+            margin: 30px auto;
+            padding: 20px;
+            background-color: white;
+            border-radius: 10px;
+        }
+
+        h2 {
+            text-align: center;
+            color: blue;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0;
+            box-sizing: border-box;
+        }
+
+        button {
+            padding: 10px;
+            width: 48%;
+            background-color: blue;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        button[type="reset"] {
+            background-color: red;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <h2>Student Registration</h2>
+
+    <form>
+        <label>Student Name:</label>
+        <input type="text" placeholder="Enter your name" required>
+
+        <label>Roll Number:</label>
+        <input type="text" placeholder="Enter roll number" required>
+
+        <label>Email:</label>
+        <input type="email" placeholder="Enter email" required>
+
+        <label>Mobile Number:</label>
+        <input type="tel" placeholder="Enter mobile number" required>
+
+        <label>Date of Birth:</label>
+        <input type="date">
+
+        <label>Gender:</label>
+        <input type="radio" name="gender" style="width:auto;"> Male
+        <input type="radio" name="gender" style="width:auto;"> Female
+
+        <label>Course:</label>
+        <select>
+            <option>Select Course</option>
+            <option>CSE</option>
+            <option>ECE</option>
+            <option>EEE</option>
+            <option>MECH</option>
+            <option>CIVIL</option>
+        </select>
+
+        <label>Address:</label>
+        <textarea rows="3" placeholder="Enter address"></textarea>
+
+        <button type="submit">login</button>
+        <button type="reset">Reset</button>
+    </form>
+
+</div>
+
+</body>
+</html>
